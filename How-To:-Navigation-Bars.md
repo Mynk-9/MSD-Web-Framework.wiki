@@ -1,4 +1,3 @@
-# How to...  
 ### Navigation Bars  
 > Navigation bars are most important tools for a user friendly site.  
 
