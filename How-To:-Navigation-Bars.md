@@ -1,6 +1,6 @@
 # How to...  
 ### Navigation Bars  
-> Navigation bars are most important for a user friendly site.  
+> Navigation bars are most important tools for a user friendly site.  
 
 There are 2 flavors of navigation bars in this Web Framework -  
 1. Top Navigation Bar (stays on top)  
