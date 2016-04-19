@@ -1,4 +1,3 @@
-Welcome to the MSD-Web-Framework wiki!
 # MSD Web Framework
 
 We love making _**good**_ and _**better**_ webpages and websites, which are better looking. But, more or less making them is tedious and long work. So, here is this Web Framework.
